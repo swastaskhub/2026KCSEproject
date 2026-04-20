@@ -7,9 +7,9 @@ function toggleTheme() {
 const comments = [
     "Got 92% thanks to this project 🔥",
     "Very clean documentation, helped a lot!",
-    "Database worked perfectly in Access 💯",
-    "Easy to understand and submit",
-    "Best KCSE project support ever 🙌",
+    "milestone one iko fiti 💯",
+    "nilifanya yangu 2024",
+    "Best KCSE project support ever ",
     "Saved me a lot of time honestly",
 ];
 
