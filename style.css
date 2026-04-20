@@ -1,0 +1,118 @@
+:root {
+    --bg: #ffffff;
+    --text: #111;
+    --card: #f5f5f5;
+}
+
+body.dark {
+    --bg: #121212;
+    --text: #fff;
+    --card: #1e1e1e;
+}
+
+body {
+    margin: 0;
+    font-family: Arial;
+    background: var(--bg);
+    color: var(--text);
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 220px;
+    height: 100vh;
+    position: fixed;
+    background: #0a0a0a;
+    color: white;
+    padding: 20px;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    margin: 15px 0;
+    text-decoration: none;
+}
+
+.theme-btn {
+    margin-top: 20px;
+    padding: 10px;
+    width: 100%;
+    cursor: pointer;
+}
+
+/* MAIN */
+.main {
+    margin-left: 240px;
+    padding: 20px;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 50px;
+}
+
+.download-btn {
+    background: green;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* FEATURES */
+.features ul {
+    list-style: none;
+}
+
+/* PRICING */
+.cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: var(--card);
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+}
+
+.popular {
+    border: 2px solid green;
+}
+
+.old {
+    text-decoration: line-through;
+    color: red;
+}
+
+.btn {
+    display: block;
+    margin-top: 10px;
+    padding: 10px;
+    background: green;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+}
+
+/* COMMENTS */
+.comments {
+    margin-top: 50px;
+}
+
+.comment {
+    background: var(--card);
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+    animation: fadeIn 1s ease;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
