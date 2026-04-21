@@ -3,12 +3,7 @@
     --text: #0f172a;
     --card: #ffffff;
     --primary: #16a34a;
-}
-
-body.dark {
-    --bg: #020617;
-    --text: #e2e8f0;
-    --card: #1e293b;
+    --yellow: #facc15;
 }
 
 body {
@@ -22,96 +17,85 @@ body {
 .navbar {
     display: flex;
     justify-content: space-between;
-    align-items: center;
-    padding: 15px 40px;
+    padding: 15px 30px;
     background: var(--card);
-    position: sticky;
-    top: 0;
     box-shadow: 0 2px 10px rgba(0,0,0,0.05);
 }
 
-.navbar nav a {
-    margin: 0 10px;
-    text-decoration: none;
-    color: var(--text);
-}
-
-.theme-btn {
-    background: var(--primary);
-    color: white;
-    border: none;
-    padding: 8px 12px;
-    border-radius: 6px;
-    cursor: pointer;
+/* CONTAINER */
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
 }
 
 /* HERO */
 .hero {
     text-align: center;
-    padding: 80px 20px;
+    padding: 60px 20px;
 }
 
-.hero h1 {
-    font-size: 34px;
-}
-
-.hero h3 {
-    color: var(--primary);
-}
-
-.desc {
-    max-width: 600px;
+.hero-card {
+    background: var(--card);
+    padding: 25px;
+    border-radius: 10px;
     margin: 20px auto;
+    line-height: 1.7;
 }
 
+/* BUTTON */
 .btn-primary {
+    display: inline-block;
+    padding: 12px 20px;
     background: var(--primary);
     color: white;
-    padding: 12px 20px;
     border-radius: 6px;
-    text-decoration: none;
 }
 
 /* FEATURES */
-.features {
-    padding: 40px 20px;
-    text-align: center;
+.info-card {
+    background: var(--card);
+    padding: 20px;
+    border-radius: 10px;
 }
 
 .feature-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
+    grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
     gap: 15px;
 }
 
 .feature-card {
     background: var(--card);
     padding: 15px;
-    border-radius: 10px;
+    border-radius: 8px;
 }
 
 /* PRICING */
-.pricing {
-    padding: 40px 20px;
-    text-align: center;
-}
-
 .cards {
     display: flex;
+    gap: 20px;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 20px;
 }
 
 .card {
     background: var(--card);
     padding: 20px;
     border-radius: 10px;
-    width: 280px;
+    width: 260px;
+    position: relative;
 }
 
-.popular {
-    border: 2px solid var(--primary);
+.badge {
+    position: absolute;
+    top: -10px;
+    right: 10px;
+    background: var(--yellow);
+    padding: 5px 10px;
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 5px;
 }
 
 .old {
@@ -122,27 +106,29 @@ body {
 .btn {
     display: block;
     margin-top: 10px;
+    text-align: center;
     background: var(--primary);
     color: white;
     padding: 10px;
     border-radius: 6px;
-    text-decoration: none;
 }
 
-/* COMMENTS */
-.comments {
-    padding: 40px 20px;
-}
-
-.comment {
-    background: var(--card);
+/* EXTRA */
+.info-btn {
+    margin-top: 20px;
     padding: 10px;
-    margin: 10px auto;
-    max-width: 500px;
-    border-radius: 6px;
+    border: none;
+    background: var(--primary);
+    color: white;
+    border-radius: 5px;
 }
 
-/* FLOATING WHATSAPP */
+.footer-note {
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+/* WHATSAPP */
 .whatsapp-float {
     position: fixed;
     bottom: 20px;
@@ -151,6 +137,66 @@ body {
     color: white;
     padding: 15px;
     border-radius: 50%;
-    text-decoration: none;
-    font-size: 20px;
+}
+.purchase {
+    position: fixed;
+    bottom: 450px;
+    left: 900px;
+    background: green;
+    color: white;
+    padding: 20px 15px;
+    border-radius: 8px;
+    font-size: 13px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    animation: slideIn 0.5s ease;
+    z-index: 9999;
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateY(20px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+:root {
+    --bg: #f8fafc;
+    --text: #0f172a;
+    --card: #ffffff;
+    --primary: #16a34a;
+}
+
+body.dark {
+    --bg: #0b1220;
+    --text: #e2e8f0;
+    --card: #1e293b;
+    --primary: #22c55e;
+}
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    transition: all 0.3s ease;
+}
+
+/* Example usage */
+.card, .hero-card, .info-card {
+    background: var(--card);
+    color: var(--text);
+}
+
+/* Button */
+.theme-btn {
+    background: var(--primary);
+    border: none;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
 }
